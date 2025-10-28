@@ -1,0 +1,25 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+# Ambiente Virtual do Python
+# NUNCA envie a pasta 'venv' para o GitHub!
+/venv/
+venv/
+
+# Artefatos de Build do PyInstaller
+# Pastas geradas ao criar o executável
+/dist/
+/build/
+
+# Arquivo de especificação do PyInstaller
+*.spec
+
+# Cache e arquivos compilados do Python
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de configuração de IDEs (Opcional, mas boa prática)
+.vscode/
+.idea/
+
